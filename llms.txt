@@ -1,0 +1,23 @@
+# OperatorOS Templates
+
+> Done-for-you Notion operating systems and policy/admin libraries for ABA clinics, home care agencies, accounting firms, wedding venues, remodelers, self-storage and newsletter operators.
+
+## Store
+- [OperatorOS Templates on Payhip](https://payhip.com/OperatorOSTemplates)
+
+## Pages
+- [Home](https://badrbkbk.github.io/operatoros-templates/): all 11 products with prices and Payhip links
+- [Operator guides](https://badrbkbk.github.io/operatoros-templates/articles.html): 11 guides matched to each product
+
+## Products
+- Wedding Venue Sales & BEO Kit, $149: https://payhip.com/b/3E6eV
+- Remodeler Money & Paperwork System, $149: https://payhip.com/b/Zdu14
+- Accounting Firm OS, $199: https://payhip.com/b/SmuQZ
+- ABA Practice Admin & Policy Library, $197: https://payhip.com/b/90oUw
+- HomeCare Agency Policy & Admin Library, $197: https://payhip.com/b/se4q6
+- ABA Practice OS, $149: https://payhip.com/b/yqPE8
+- CaseCare OS, $179: https://payhip.com/b/xouAp
+- StorageOps OS, $129: https://payhip.com/b/vm2AZ
+- RemodelPro OS, $149: https://payhip.com/b/S2gXA
+- VenueBook OS, $119: https://payhip.com/b/2oUgZ
+- Newsletter Ad Ops OS, $39: https://payhip.com/b/wyT38
