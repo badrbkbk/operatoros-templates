@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://badrbkbk.github.io/operatoros-templates/sitemap.xml
