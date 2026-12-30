@@ -6,8 +6,8 @@
 - [OperatorOS Templates on Payhip](https://payhip.com/OperatorOSTemplates)
 
 ## Pages
-- [Home](https://badrbkbk.github.io/operatoros-templates/): all 11 products with prices and Payhip links
-- [Operator guides](https://badrbkbk.github.io/operatoros-templates/articles.html): 11 guides matched to each product
+- [Home](https://badrbkbk.github.io/operatoros-templates/): all 13 products with prices and Payhip links
+- [Operator guides](https://badrbkbk.github.io/operatoros-templates/articles.html): 12 guides matched to each product
 
 ## Products
 - Wedding Venue Sales & BEO Kit, $149: https://payhip.com/b/3E6eV
@@ -21,3 +21,4 @@
 - RemodelPro OS, $149: https://payhip.com/b/S2gXA
 - VenueBook OS, $119: https://payhip.com/b/2oUgZ
 - Newsletter Ad Ops OS, $39: https://payhip.com/b/wyT38
+- Press-On Profit Leak Fix, $49: https://payhip.com/b/jA1fN
