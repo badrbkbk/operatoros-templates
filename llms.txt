@@ -7,7 +7,7 @@
 
 ## Pages
 - [Home](https://badrbkbk.github.io/operatoros-templates/): all 14 products with prices and Payhip links
-- [Operator guides](https://badrbkbk.github.io/operatoros-templates/articles.html): 15 guides matched to the products, including lash training pricing, a 2-day classic + volume curriculum outline and press-on sizing kits
+- [Operator guides](https://badrbkbk.github.io/operatoros-templates/articles.html): 17 guides matched to the products, including lash training pricing, a 2-day classic + volume curriculum outline, press-on sizing kits, a lash student deposit policy guide and a Valentine's press-on nail launch plan
 
 ## Products
 - Wedding Venue Sales & BEO Kit, $149: https://payhip.com/b/3E6eV
@@ -29,3 +29,8 @@
 ## Free tools
 - [Lash Class Pricing Calculator](https://badrbkbk.github.io/operatoros-templates/lash-class-pricing-calculator.html): free calculator to price a lash class and find the break-even student count
 - [Press-On Pricing Calculator](https://badrbkbk.github.io/operatoros-templates/press-on-pricing-calculator.html): free calculator to price a press-on nail set including time and materials
+
+
+## Latest guides
+- [Lash Student Deposit Policy: How Much to Charge and What to Say](https://badrbkbk.github.io/operatoros-templates/articles.html): how much deposit to charge lash students, what it covers, reschedule/cancel/no-show rules and exact wording. Free worksheet: https://payhip.com/b/3hSlB — Full bundle: https://payhip.com/b/ugtae — Calculator: https://badrbkbk.github.io/operatoros-templates/lash-class-pricing-calculator.html
+- [Valentine's Press-On Nail Launch Plan](https://badrbkbk.github.io/operatoros-templates/articles.html): January launch timeline, focused collection, sizing kits, capacity caps and order-by dates for February 14. Free checklist: https://payhip.com/b/XN5g3 — Full system: https://payhip.com/b/jA1fN — Calculator: https://badrbkbk.github.io/operatoros-templates/press-on-pricing-calculator.html
