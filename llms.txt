@@ -6,7 +6,7 @@
 - [OperatorOS Templates on Payhip](https://payhip.com/OperatorOSTemplates)
 
 ## Pages
-- [Home](https://badrbkbk.github.io/operatoros-templates/): all 15 products with prices and Payhip links
+- [Home](https://badrbkbk.github.io/operatoros-templates/): all 16 products with prices and Payhip links
 - [Operator guides](https://badrbkbk.github.io/operatoros-templates/articles.html): 18 guides matched to the products, including lash training pricing, a 2-day classic + volume curriculum outline, press-on sizing kits, a lash student deposit policy guide, a Valentine's press-on nail launch plan and how much to charge for brow training
 
 ## Products
@@ -27,6 +27,7 @@
   - Free: Lash training pricing worksheet: https://payhip.com/b/3hSlB
   - Brow Academy Launch OS, $199 (NEWYEAR27 $139.30 until January 7, 2027): complete academy bundle for brow educators — 49-page student manual, 45 teaching slides, 37-question exam, certificates, onboarding, Notion OS, workbook and Pinterest engine: https://payhip.com/b/HnlF1 
   - Free: Brow class pricing worksheet: https://payhip.com/b/E8NUg
+  - Beauty Educator Empire Bundle, $399 ($497 separately; NEWYEAR27 $279.30 until January 7, 2027): complete bundle for beauty educators: https://payhip.com/b/38VmD
 
 ## Free tools
 - [Lash Class Pricing Calculator](https://badrbkbk.github.io/operatoros-templates/lash-class-pricing-calculator.html): free calculator to price a lash class and find the break-even student count
