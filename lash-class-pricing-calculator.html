@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lash Class Pricing Calculator — How Much to Charge for Lash Training | OperatorOS Templates</title>
+<meta name="description" content="Free lash class pricing calculator for lash educators: kit, materials, venue, teaching hours, fees and margin in — exact price, break-even students and profit at 2/4/6 students out.">
+<link rel="canonical" href="https://badrbkbk.github.io/operatoros-templates/lash-class-pricing-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lash Class Pricing Calculator — How Much to Charge for Lash Training">
+<meta property="og:description" content="Price your first lash class from kit + venue + your hours, with break-even and profit scenarios. Free tool by OperatorOS Templates.">
+<meta property="og:url" content="https://badrbkbk.github.io/operatoros-templates/lash-class-pricing-calculator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Lash Class Pricing Calculator",
+      "url": "https://badrbkbk.github.io/operatoros-templates/lash-class-pricing-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "OperatorOS Templates" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How much should I charge for lash training?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add venue plus your teaching and prep hours at your wage, plus students times (kit + materials), divide by students, then divide by (1 - fees% - margin%). In the worked example on this page that gives $795 per student priced for four, with break-even at two students. Your inputs will differ — that is the point." } },
+        { "@type": "Question", "name": "How many students do I need to break even on a lash class?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Divide fixed costs (venue + your hours) by contribution per student (price after fees, minus kit and materials). In the example, $900 fixed costs divided by $465.25 contribution gives break-even at 2 students." } },
+        { "@type": "Question", "name": "How much deposit should lash students pay?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Enough to cover the student kit — $250 in the example. Collect deposits before ordering kits, state the balance due date, and publish cancellation, transfer and minimum-enrollment terms in advance." } },
+        { "@type": "Question", "name": "Does completing my class license my students?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. A certificate of completion records that a student finished your training; it is not a license. Licensing rules vary by state and country, and students must check what they need to practise legally." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --cream:#faf5ef; --blush:#f3e2da; --blush-deep:#e8c9bc;
+    --plum:#3d2436; --plum-soft:#5a3a4f; --gold:#b98a3e; --ink:#2e2129;
+    --muted:#7a6872; --card:#fffdfb; --line:#e7d8cf;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-text-size-adjust:100%}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 16px 56px}
+  header.site{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+    padding:6px 2px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-size:1.05rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--plum);text-decoration:none}
+  .brand small{display:block;font-size:.62rem;letter-spacing:.3em;color:var(--gold);margin-top:2px}
+  nav.site a{color:var(--plum-soft);text-decoration:none;font-size:.9rem;margin-left:16px}
+  nav.site a:hover{text-decoration:underline}
+  .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.68rem;color:var(--gold);
+    margin:34px 0 10px;font-weight:600}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--plum);
+    font-size:clamp(1.9rem,6vw,2.9rem);line-height:1.15;margin:0 0 14px}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--plum);
+    font-size:1.45rem;margin:38px 0 10px}
+  .answer{font-size:1.06rem;max-width:44em}
+  .answer strong{color:var(--plum)}
+  .calc{display:grid;grid-template-columns:1fr;gap:18px;margin-top:26px}
+  @media(min-width:720px){.calc{grid-template-columns:1fr 1fr}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:22px 20px;box-shadow:0 10px 30px rgba(61,36,54,.06)}
+  .panel h2{margin-top:0;font-size:1.2rem}
+  label{display:block;font-size:.86rem;color:var(--plum-soft);margin:14px 0 5px;font-weight:600}
+  .hint{font-weight:400;color:var(--muted);font-size:.8rem}
+  input[type=number]{width:100%;padding:12px 14px;font-size:1.05rem;border:1px solid var(--blush-deep);
+    border-radius:12px;background:#fff;color:var(--ink)}
+  input[type=number]:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .results{background:linear-gradient(160deg,var(--plum),var(--plum-soft));color:#fdf7f2;border:none}
+  .results h2{color:#fdf7f2}
+  .big{font-family:Georgia,"Times New Roman",serif;font-size:2.6rem;line-height:1.1;margin:4px 0 2px}
+  .big-label{letter-spacing:.22em;text-transform:uppercase;font-size:.66rem;color:var(--blush-deep)}
+  .stat{display:flex;justify-content:space-between;gap:14px;padding:11px 0;
+    border-bottom:1px solid rgba(243,226,218,.22);font-size:.98rem}
+  .stat:last-child{border-bottom:none}
+  .stat b{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stat span{color:var(--blush)}
+  .note{font-size:.85rem;color:var(--muted);margin-top:14px}
+  .results .note{color:var(--blush-deep)}
+  .cta{background:var(--blush);border:1px solid var(--blush-deep);border-radius:18px;
+    padding:26px 22px;margin-top:30px;text-align:center}
+  .cta h2{margin-top:0}
+  .btn{display:inline-block;background:var(--plum);color:#fdf7f2;text-decoration:none;
+    padding:14px 26px;border-radius:999px;font-weight:600;margin:8px 6px 0}
+  .btn.alt{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+  .btn:hover{opacity:.88}
+  .sale{font-size:.9rem;color:var(--plum-soft);margin-top:14px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 18px;margin-top:10px}
+  summary{cursor:pointer;font-weight:600;color:var(--plum)}
+  details p{margin:10px 0 4px}
+  footer.site{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:.85rem;color:var(--muted)}
+  footer.site a{color:var(--plum-soft)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./">OperatorOS<small>Templates</small></a>
+    <nav class="site" aria-label="Site">
+      <a href="./">Products</a>
+      <a href="articles.html">Guides</a>
+      <a href="press-on-pricing-calculator.html">Press-On Calculator</a>
+    </nav>
+  </header>
+
+  <p class="eyebrow">Free tool · Lash educator pricing</p>
+  <h1>Lash Class Pricing Calculator</h1>
+  <p class="answer"><strong>How much should you charge for lash training?</strong>
+  Add venue + your teaching and prep hours at your wage + students × (kit + materials),
+  divide by students, then gross up for fees and margin. In the worked example below that is
+  <strong>$795 per student</strong> priced for four, with <strong>break-even at just 2 students</strong>.
+  Change any number — the price, contribution and profit scenarios update instantly.
+  Example figures illustrate the math; run your own numbers.</p>
+
+  <div class="calc">
+    <section class="panel" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">Your class numbers</h2>
+      <form id="calc-form" novalidate>
+        <div class="row2">
+          <div>
+            <label for="kit">Student kit cost ($)</label>
+            <input type="number" id="kit" inputmode="decimal" min="0" step="any" value="250">
+          </div>
+          <div>
+            <label for="materials">Materials per student ($)</label>
+            <input type="number" id="materials" inputmode="decimal" min="0" step="any" value="40">
+          </div>
+        </div>
+        <label for="venue">Venue hire ($)</label>
+        <input type="number" id="venue" inputmode="decimal" min="0" step="any" value="300">
+        <div class="row2">
+          <div>
+            <label for="hours">Teaching + prep hours</label>
+            <input type="number" id="hours" inputmode="decimal" min="0" step="any" value="12">
+          </div>
+          <div>
+            <label for="wage">Your wage ($/hour)</label>
+            <input type="number" id="wage" inputmode="decimal" min="0" step="any" value="50">
+          </div>
+        </div>
+        <div class="row2">
+          <div>
+            <label for="fees">Fees (%) <span class="hint">processing/platform</span></label>
+            <input type="number" id="fees" inputmode="decimal" min="0" max="99" step="any" value="5">
+          </div>
+          <div>
+            <label for="margin">Target margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" min="0" max="99" step="any" value="30">
+          </div>
+        </div>
+        <label for="students">Students you price for <span class="hint">realistic fill, not max seats</span></label>
+        <input type="number" id="students" inputmode="numeric" min="1" step="1" value="4">
+      </form>
+      <p class="note">Deposit rule of thumb: set the student deposit equal to the kit cost,
+      and order kits only after deposits clear.</p>
+    </section>
+
+    <section class="panel results" aria-labelledby="results-h" aria-live="polite">
+      <h2 id="results-h">Your price</h2>
+      <p class="big-label">Charge per student</p>
+      <p class="big" id="out-suggested">$795</p>
+      <p class="note" id="out-exact-note">Exact price $792.31, rounded up to the nearest $5.</p>
+      <div class="stat"><span>Exact price</span><b id="out-exact">$792.31</b></div>
+      <div class="stat"><span>Fixed costs (venue + your hours)</span><b id="out-fixed">$900.00</b></div>
+      <div class="stat"><span>Variable cost per student</span><b id="out-variable">$290.00</b></div>
+      <div class="stat"><span>Total class cost</span><b id="out-total">$2,060.00</b></div>
+      <div class="stat"><span>Contribution per student</span><b id="out-contribution">$465.25</b></div>
+      <div class="stat"><span>Break-even students</span><b id="out-breakeven">2</b></div>
+      <div class="stat"><span>Profit at 2 students</span><b id="out-profit2">$30.50</b></div>
+      <div class="stat"><span>Profit at 4 students</span><b id="out-profit4">$961.00</b></div>
+      <div class="stat"><span>Profit at 6 students</span><b id="out-profit6">$1,891.50</b></div>
+      <p class="note">Profit is after paying yourself your wage. Example math only —
+      no income or student numbers are guaranteed.</p>
+    </section>
+  </div>
+
+  <section class="cta">
+    <h2>Want the worksheet behind this calculator?</h2>
+    <p>The free Lash Class Pricing Worksheet walks through this formula with a fill-in
+    worksheet, kit-cost checklist, deposit policy wording and a 30-day first-class launch
+    checklist — plus the Excel calculator.</p>
+    <a class="btn" href="https://payhip.com/b/3hSlB">Download the free worksheet</a>
+    <a class="btn alt" href="https://payhip.com/b/ugtae">See Lash Academy Launch OS — $249</a>
+    <!-- Dated sale note: remove after January 7, 2027 -->
+    <p class="sale">New Year launch offer: code <strong>NEWYEAR27</strong> takes 30% off
+    Lash Academy Launch OS — $174.30 instead of $249 — until January 7, 2027.</p>
+  </section>
+
+  <h2>How the formula works</h2>
+  <p><strong>Exact price = (fixed costs + students × variable cost) ÷ students ÷ (1 − fees% − margin%).</strong>
+  Fixed costs are venue plus your teaching and prep hours at your wage — the hours most
+  educators forget. Variable cost is the student kit plus materials consumed in class.
+  Dividing by (1 − fees% − margin%) grosses the price up so that after fees are taken and
+  your margin is set aside, the rest still covers every cost. Pricing for a realistic fill
+  (often four in a first small class) keeps you safe if two seats stay empty.</p>
+  <p><strong>Break-even</strong> is fixed costs divided by contribution per student — what each
+  enrollment leaves after its own kit, materials and fees. Below break-even, reschedule under
+  your stated terms; every student above it is where the class earns.</p>
+
+  <h2>Frequently asked questions</h2>
+  <details>
+    <summary>How much should I charge for lash training?</summary>
+    <p>Use the formula above with your own kit, venue, hours and wage. In the worked example
+    that gives $795 per student priced for four, with break-even at two students. Copying a
+    competitor's tuition inherits her costs, not yours.</p>
+  </details>
+  <details>
+    <summary>How many students do I need to break even?</summary>
+    <p>Fixed costs ÷ contribution per student. In the example, $900 ÷ $465.25 ≈ 1.94, so
+    break-even is 2 students. Decide your minimum-enrollment rule before taking deposits.</p>
+  </details>
+  <details>
+    <summary>How much deposit should lash students pay?</summary>
+    <p>Enough to cover the student kit — $250 in the example, leaving a $545 balance at the
+    $795 price. Collect deposits before ordering kits and state the balance due date in writing.</p>
+  </details>
+  <details>
+    <summary>Does completing my class license my students?</summary>
+    <p>No. A certificate of completion records that a student finished your training; it is not
+    a license. Licensing rules vary by state and country — say so clearly in your terms.</p>
+  </details>
+
+  <footer class="site">
+    <p>Free tool by <a href="./">OperatorOS Templates</a>. Example figures illustrate the math —
+    run your own numbers. No income or student numbers are guaranteed. A certificate of
+    completion is not a license. Support: Farridab1@gmail.com</p>
+    <p>More free tools: <a href="press-on-pricing-calculator.html">Press-On Pricing Calculator</a> ·
+    Guides: <a href="articles.html">Operator guides</a></p>
+  </footer>
+</div>
+
+<script>
+"use strict";
+function calcLash(i) {
+  var fixed = i.venue + i.hours * i.wage;
+  var variable = i.kit + i.materials;
+  var total = fixed + i.students * variable;
+  var denom = 1 - i.fees / 100 - i.margin / 100;
+  var exact = denom > 0 && i.students > 0 ? total / i.students / denom : NaN;
+  var suggested = isFinite(exact) ? Math.ceil(exact / 5) * 5 : NaN;
+  var contribution = isFinite(suggested)
+    ? suggested * (1 - i.fees / 100) - variable : NaN;
+  var breakEven = contribution > 0 ? Math.ceil(fixed / contribution) : NaN;
+  function profit(n) { return n * contribution - fixed; }
+  return {
+    fixed: fixed, variable: variable, total: total, exact: exact,
+    suggested: suggested, contribution: contribution, breakEven: breakEven,
+    profit2: profit(2), profit4: profit(4), profit6: profit(6)
+  };
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { calcLash: calcLash };
+}
+if (typeof document !== "undefined") {
+  var money = function (v) {
+    return isFinite(v)
+      ? "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+      : "—";
+  };
+  var num = function (id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isFinite(v) && v >= 0 ? v : 0;
+  };
+  var update = function () {
+    var r = calcLash({
+      kit: num("kit"), materials: num("materials"), venue: num("venue"),
+      hours: num("hours"), wage: num("wage"), fees: num("fees"),
+      margin: num("margin"), students: Math.max(1, Math.round(num("students")) || 1)
+    });
+    document.getElementById("out-suggested").textContent =
+      isFinite(r.suggested) ? "$" + r.suggested.toLocaleString("en-US") : "—";
+    document.getElementById("out-exact-note").textContent = isFinite(r.exact)
+      ? "Exact price " + money(r.exact) + ", rounded up to the nearest $5."
+      : "Fees + margin must stay below 100%.";
+    document.getElementById("out-exact").textContent = money(r.exact);
+    document.getElementById("out-fixed").textContent = money(r.fixed);
+    document.getElementById("out-variable").textContent = money(r.variable);
+    document.getElementById("out-total").textContent = money(r.total);
+    document.getElementById("out-contribution").textContent = money(r.contribution);
+    document.getElementById("out-breakeven").textContent =
+      isFinite(r.breakEven) ? String(r.breakEven) : "—";
+    document.getElementById("out-profit2").textContent = money(r.profit2);
+    document.getElementById("out-profit4").textContent = money(r.profit4);
+    document.getElementById("out-profit6").textContent = money(r.profit6);
+  };
+  document.getElementById("calc-form").addEventListener("input", update);
+  update();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Press-On Nail Pricing Calculator — How to Price Custom Press-On Nails | OperatorOS Templates</title>
+<meta name="description" content="Free press-on nail pricing calculator for sellers: materials, packaging, shipping, your minutes and wage in — true cost, recommended price, profit per set and break-even sets out.">
+<link rel="canonical" href="https://badrbkbk.github.io/operatoros-templates/press-on-pricing-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Press-On Nail Pricing Calculator — How to Price Custom Press-On Nails">
+<meta property="og:description" content="Price custom press-on sets on materials plus your time, not guesswork. True cost, recommended price and break-even sets. Free tool by OperatorOS Templates.">
+<meta property="og:url" content="https://badrbkbk.github.io/operatoros-templates/press-on-pricing-calculator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Press-On Nail Pricing Calculator",
+      "url": "https://badrbkbk.github.io/operatoros-templates/press-on-pricing-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "OperatorOS Templates" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I price custom press-on nails?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add materials, packaging, shipping and your minutes at your hourly wage to get true cost, then divide by (1 - fees% - margin%). In the solid-set example on this page, true cost is $23.20 and the recommended price at 9.5% fees and 30% margin is $38.35." } },
+        { "@type": "Question", "name": "How much profit should a press-on set make?",
+          "acceptedAnswer": { "@type": "Answer", "text": "After materials, packaging, shipping, your paid time and fees, the example solid set keeps $11.51 per set — about $15.35 per hour of painting time. If your current price keeps near zero after paying yourself, the set is underpriced." } },
+        { "@type": "Question", "name": "How many press-on sets do I need to sell to break even?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Divide monthly fixed costs by profit per set. With $120 monthly fixed costs and $11.51 profit per solid set, break-even is 11 sets a month in the example." } },
+        { "@type": "Question", "name": "Should shipping be included in the press-on price?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Count it either way: if buyers pay shipping separately, remove it from the calculator; if you offer free shipping, keep it in true cost so the price covers it." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --cream:#faf5ef; --blush:#f3e2da; --blush-deep:#e8c9bc;
+    --plum:#3d2436; --plum-soft:#5a3a4f; --gold:#b98a3e; --ink:#2e2129;
+    --muted:#7a6872; --card:#fffdfb; --line:#e7d8cf;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-text-size-adjust:100%}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 16px 56px}
+  header.site{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+    padding:6px 2px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-size:1.05rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--plum);text-decoration:none}
+  .brand small{display:block;font-size:.62rem;letter-spacing:.3em;color:var(--gold);margin-top:2px}
+  nav.site a{color:var(--plum-soft);text-decoration:none;font-size:.9rem;margin-left:16px}
+  nav.site a:hover{text-decoration:underline}
+  .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.68rem;color:var(--gold);
+    margin:34px 0 10px;font-weight:600}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--plum);
+    font-size:clamp(1.9rem,6vw,2.9rem);line-height:1.15;margin:0 0 14px}
+  h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--plum);
+    font-size:1.45rem;margin:38px 0 10px}
+  .answer{font-size:1.06rem;max-width:44em}
+  .answer strong{color:var(--plum)}
+  .calc{display:grid;grid-template-columns:1fr;gap:18px;margin-top:26px}
+  @media(min-width:720px){.calc{grid-template-columns:1fr 1fr}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:22px 20px;box-shadow:0 10px 30px rgba(61,36,54,.06)}
+  .panel h2{margin-top:0;font-size:1.2rem}
+  label{display:block;font-size:.86rem;color:var(--plum-soft);margin:14px 0 5px;font-weight:600}
+  .hint{font-weight:400;color:var(--muted);font-size:.8rem}
+  input[type=number]{width:100%;padding:12px 14px;font-size:1.05rem;border:1px solid var(--blush-deep);
+    border-radius:12px;background:#fff;color:var(--ink)}
+  input[type=number]:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+  .presets button{border:1.5px solid var(--plum);background:transparent;color:var(--plum);
+    border-radius:999px;padding:8px 16px;font-weight:600;cursor:pointer;font-size:.9rem}
+  .presets button:hover,.presets button.active{background:var(--plum);color:#fdf7f2}
+  .results{background:linear-gradient(160deg,var(--plum),var(--plum-soft));color:#fdf7f2;border:none}
+  .results h2{color:#fdf7f2}
+  .big{font-family:Georgia,"Times New Roman",serif;font-size:2.6rem;line-height:1.1;margin:4px 0 2px}
+  .big-label{letter-spacing:.22em;text-transform:uppercase;font-size:.66rem;color:var(--blush-deep)}
+  .stat{display:flex;justify-content:space-between;gap:14px;padding:11px 0;
+    border-bottom:1px solid rgba(243,226,218,.22);font-size:.98rem}
+  .stat:last-child{border-bottom:none}
+  .stat b{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .stat span{color:var(--blush)}
+  .note{font-size:.85rem;color:var(--muted);margin-top:14px}
+  .results .note{color:var(--blush-deep)}
+  .cta{background:var(--blush);border:1px solid var(--blush-deep);border-radius:18px;
+    padding:26px 22px;margin-top:30px;text-align:center}
+  .cta h2{margin-top:0}
+  .btn{display:inline-block;background:var(--plum);color:#fdf7f2;text-decoration:none;
+    padding:14px 26px;border-radius:999px;font-weight:600;margin:8px 6px 0}
+  .btn.alt{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+  .btn:hover{opacity:.88}
+  .sale{font-size:.9rem;color:var(--plum-soft);margin-top:14px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 18px;margin-top:10px}
+  summary{cursor:pointer;font-weight:600;color:var(--plum)}
+  details p{margin:10px 0 4px}
+  footer.site{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:.85rem;color:var(--muted)}
+  footer.site a{color:var(--plum-soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="brand" href="./">OperatorOS<small>Templates</small></a>
+    <nav class="site" aria-label="Site">
+      <a href="./">Products</a>
+      <a href="articles.html">Guides</a>
+      <a href="lash-class-pricing-calculator.html">Lash Calculator</a>
+    </nav>
+  </header>
+
+  <p class="eyebrow">Free tool · Press-on seller pricing</p>
+  <h1>Press-On Nail Pricing Calculator</h1>
+  <p class="answer"><strong>How much should a custom press-on set cost?</strong>
+  Materials + packaging + shipping + your minutes at your wage = true cost; divide by
+  (1 − fees% − margin%) for the price. In the solid-set example below, true cost is
+  <strong>$23.20</strong> and the recommended price is <strong>$38.35</strong>, keeping
+  <strong>$11.51 profit per set</strong> after paying yourself. Change any number —
+  results update instantly. Example figures illustrate the math; run your own numbers.</p>
+
+  <div class="calc">
+    <section class="panel" aria-labelledby="inputs-h">
+      <h2 id="inputs-h">Your set numbers</h2>
+      <div class="presets" role="group" aria-label="Example presets">
+        <button type="button" data-preset="solid" class="active">Solid</button>
+        <button type="button" data-preset="french">French / Chrome</button>
+        <button type="button" data-preset="art">Full Art</button>
+      </div>
+      <form id="calc-form" novalidate>
+        <div class="row2">
+          <div>
+            <label for="materials">Materials per set ($)</label>
+            <input type="number" id="materials" inputmode="decimal" min="0" step="any" value="4.50">
+          </div>
+          <div>
+            <label for="packaging">Packaging per set ($)</label>
+            <input type="number" id="packaging" inputmode="decimal" min="0" step="any" value="1.20">
+          </div>
+        </div>
+        <label for="shipping">Shipping per set ($) <span class="hint">0 if buyers pay it separately</span></label>
+        <input type="number" id="shipping" inputmode="decimal" min="0" step="any" value="4.00">
+        <div class="row2">
+          <div>
+            <label for="minutes">Minutes per set</label>
+            <input type="number" id="minutes" inputmode="decimal" min="0" step="any" value="45">
+          </div>
+          <div>
+            <label for="wage">Your wage ($/hour)</label>
+            <input type="number" id="wage" inputmode="decimal" min="0" step="any" value="18">
+          </div>
+        </div>
+        <div class="row2">
+          <div>
+            <label for="fees">Fees (%) <span class="hint">marketplace + payment</span></label>
+            <input type="number" id="fees" inputmode="decimal" min="0" max="99" step="any" value="9.5">
+          </div>
+          <div>
+            <label for="margin">Target margin (%)</label>
+            <input type="number" id="margin" inputmode="decimal" min="0" max="99" step="any" value="30">
+          </div>
+        </div>
+        <label for="fixed">Monthly fixed costs ($) <span class="hint">for break-even sets</span></label>
+        <input type="number" id="fixed" inputmode="decimal" min="0" step="any" value="120">
+      </form>
+      <p class="note">Count every minute: painting, curing, sizing checks, packing and
+      messages. Unpaid minutes are the most common press-on profit leak.</p>
+    </section>
+
+    <section class="panel results" aria-labelledby="results-h" aria-live="polite">
+      <h2 id="results-h">Your price</h2>
+      <p class="big-label">Recommended price per set</p>
+      <p class="big" id="out-price">$38.35</p>
+      <p class="note" id="out-price-note">True cost grossed up for 9.5% fees and 30% margin.</p>
+      <div class="stat"><span>True cost per set</span><b id="out-truecost">$23.20</b></div>
+      <div class="stat"><span>Your labor in the set</span><b id="out-labor">$13.50</b></div>
+      <div class="stat"><span>Profit per set</span><b id="out-profit">$11.51</b></div>
+      <div class="stat"><span>Profit per painting hour</span><b id="out-profithr">$15.35</b></div>
+      <div class="stat"><span>Break-even sets / month</span><b id="out-breakeven">11</b></div>
+      <p class="note">Profit is after paying yourself your wage and after fees.
+      Example math only — no income or sales numbers are guaranteed.</p>
+    </section>
+  </div>
+
+  <section class="cta">
+    <h2>Price the whole shop, not just one set</h2>
+    <p>Start free with the Valentine's 2027 Press-On Launch Checklist — sizing card and
+    pricing worksheet included. The full Press-On Profit Leak Fix adds the Notion system
+    for orders, sizes, launches and reorders, printable parcel cards and scripts.</p>
+    <a class="btn" href="https://payhip.com/b/XN5g3">Download the free checklist</a>
+    <a class="btn alt" href="https://payhip.com/b/jA1fN">See Press-On Profit Leak Fix — $49</a>
+    <!-- Dated sale note: remove after January 7, 2027 -->
+    <p class="sale">New Year offer: code <strong>NEWYEAR27</strong> takes 30% off everything
+    in the store until January 7, 2027.</p>
+  </section>
+
+  <h2>How the formula works</h2>
+  <p><strong>True cost = materials + packaging + shipping + (minutes ÷ 60 × wage).</strong>
+  <strong>Recommended price = true cost ÷ (1 − fees% − margin%).</strong> The gross-up means
+  that after marketplace and payment fees are taken and your margin is set aside, the rest
+  still covers the set and your time. <strong>Profit per set</strong> is what remains after
+  true cost and fees — in the example it equals the 30% margin share of the price.
+  <strong>Break-even sets</strong> are monthly fixed costs divided by profit per set: the
+  number of sets that must sell before the shop itself starts earning.</p>
+  <p>Try the presets: a French/chrome set (75 minutes) recommends $55.70 and a full-art set
+  (120 minutes) $82.15 at the same wage, fees and margin — time, not polish, is what makes
+  art sets expensive.</p>
+
+  <h2>Frequently asked questions</h2>
+  <details>
+    <summary>How do I price custom press-on nails?</summary>
+    <p>Add materials, packaging, shipping and your minutes at your wage, then divide by
+    (1 − fees% − margin%). Solid example: $23.20 true cost ÷ 0.605 = $38.35.</p>
+  </details>
+  <details>
+    <summary>How much profit should a press-on set make?</summary>
+    <p>After paying yourself and fees, the example solid set keeps $11.51 — about $15.35 per
+    painting hour. If your current price keeps near zero after your wage, it is underpriced.</p>
+  </details>
+  <details>
+    <summary>How many sets break even each month?</summary>
+    <p>Monthly fixed costs ÷ profit per set. At $120 fixed and $11.51 profit, break-even is
+    11 solid sets a month in the example.</p>
+  </details>
+  <details>
+    <summary>Should shipping be in the price?</summary>
+    <p>Count it either way: buyers pay it separately, set shipping to 0 here; you offer free
+    shipping, keep it in true cost so the price covers it.</p>
+  </details>
+
+  <footer class="site">
+    <p>Free tool by <a href="./">OperatorOS Templates</a>. Example figures illustrate the math —
+    run your own numbers. No income or sales numbers are guaranteed. Support: Farridab1@gmail.com</p>
+    <p>More free tools: <a href="lash-class-pricing-calculator.html">Lash Class Pricing Calculator</a> ·
+    Guides: <a href="articles.html">Operator guides</a></p>
+  </footer>
+</div>
+
+<script>
+"use strict";
+function calcPressOn(i) {
+  var labor = i.minutes / 60 * i.wage;
+  var trueCost = i.materials + i.packaging + i.shipping + labor;
+  var denom = 1 - i.fees / 100 - i.margin / 100;
+  var price = denom > 0 ? Math.round(trueCost / denom * 100) / 100 : NaN;
+  var profit = isFinite(price)
+    ? Math.round((price - trueCost - price * i.fees / 100) * 100) / 100 : NaN;
+  var profitPerHour = i.minutes > 0 && isFinite(profit)
+    ? profit / (i.minutes / 60) : NaN;
+  var breakEven = profit > 0 ? Math.ceil(i.fixed / profit) : NaN;
+  return {
+    labor: labor, trueCost: trueCost, price: price, profit: profit,
+    profitPerHour: profitPerHour, breakEven: breakEven
+  };
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { calcPressOn: calcPressOn };
+}
+if (typeof document !== "undefined") {
+  var money = function (v) {
+    return isFinite(v)
+      ? "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+      : "—";
+  };
+  var num = function (id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isFinite(v) && v >= 0 ? v : 0;
+  };
+  var update = function () {
+    var r = calcPressOn({
+      materials: num("materials"), packaging: num("packaging"),
+      shipping: num("shipping"), minutes: num("minutes"), wage: num("wage"),
+      fees: num("fees"), margin: num("margin"), fixed: num("fixed")
+    });
+    document.getElementById("out-price").textContent = money(r.price);
+    document.getElementById("out-price-note").textContent = isFinite(r.price)
+      ? "True cost grossed up for " + num("fees") + "% fees and " + num("margin") + "% margin."
+      : "Fees + margin must stay below 100%.";
+    document.getElementById("out-truecost").textContent = money(r.trueCost);
+    document.getElementById("out-labor").textContent = money(r.labor);
+    document.getElementById("out-profit").textContent = money(r.profit);
+    document.getElementById("out-profithr").textContent = money(r.profitPerHour);
+    document.getElementById("out-breakeven").textContent =
+      isFinite(r.breakEven) ? String(r.breakEven) : "—";
+  };
+  var presets = {
+    solid:  { materials: 4.50, minutes: 45 },
+    french: { materials: 6.00, minutes: 75 },
+    art:    { materials: 8.50, minutes: 120 }
+  };
+  var buttons = document.querySelectorAll("[data-preset]");
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var p = presets[btn.getAttribute("data-preset")];
+      document.getElementById("materials").value = p.materials.toFixed(2);
+      document.getElementById("minutes").value = p.minutes;
+      buttons.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      update();
+    });
+  });
+  document.getElementById("calc-form").addEventListener("input", function () {
+    buttons.forEach(function (b) { b.classList.remove("active"); });
+    update();
+  });
+  update();
+}
+</script>
+</body>
+</html>
